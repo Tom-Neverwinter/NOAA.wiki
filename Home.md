@@ -116,7 +116,17 @@ Email Address: your email address
 Upgrade Key: CGHZ-PP9G-EAJZ-AWKK-NDNX
 ```
 
-### install tweepy
+make the directories
+
+```
+cd ~
+mkdir weather
+cd weather
+mkdir predict
+cd predict
+```
+
+### install Twython
 Twitter upload
 
 ```
@@ -125,7 +135,7 @@ sudo pip install -U pip
 (this will uninstall pip and replace it with a version that works).
 
 ```
-sudo pip install tweepy
+sudo pip install twython
 ```
 
 --------------------------------------------------------------------------------------------------------------
@@ -134,22 +144,10 @@ sudo pip install tweepy
 
 ```
 cd ~
-git clone https://github.com/Tom-Neverwinter/raspberry-noaa.git
+git clone https://github.com/Tom-Neverwinter/NOAA.git
 ```
 
-rename noaa.conf to .noaa.conf (odd linux issue) then Move .noaa.conf to your home folder
 ```
-sudo mv /home/pi/raspberry-noaa/noaa.conf /home/pi/raspberry-noaa/.noaa.conf
-sudo cp /home/pi/raspberry-noaa/.noaa.conf /root/
-sudo cp /home/pi/raspberry-noaa/.noaa.conf ~/
-```
-
-Set your NOAA_HOME and NOAA_OUTPUT paths???
-
-```
-mkdir /home/pi/weather
-mkdir /home/pi/weather/predict
-
 mv /home/pi/raspberry-noaa/post.py /home/pi/weather/predict
 mv /home/pi/raspberry-noaa/prune.sh /home/pi/weather/predict
 mv /home/pi/raspberry-noaa/receive.sh /home/pi/weather/predict
@@ -158,16 +156,13 @@ mv /home/pi/raspberry-noaa/schedule_sat.sh /home/pi/weather/predict
 mv /home/pi/raspberry-noaa/sun.py /home/pi/weather/predict
 ```
 
-if you want to add google drive functionality, edit receive.sh
-https://olivermarshall.net/how-to-upload-a-file-to-google-drive-from-the-command-line/
-
 ```
 cd weather/predict/
 chmod +x post.py
 chmod +x prune.sh
-chmod +x receive.sh
-chmod +x schedule.sh
-chmod +x schedule_sat.sh
+chmod +x schedule_satellite.sh
+chmod +x schedule_all.sh
+chmod +x schedule_satellite.sh
 chmod +x sun.py
 ```
 
