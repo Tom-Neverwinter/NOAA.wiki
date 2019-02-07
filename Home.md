@@ -148,28 +148,23 @@ git clone https://github.com/Tom-Neverwinter/NOAA.git
 ```
 
 ```
-mv /home/pi/raspberry-noaa/post.py /home/pi/weather/predict
-mv /home/pi/raspberry-noaa/prune.sh /home/pi/weather/predict
-mv /home/pi/raspberry-noaa/receive.sh /home/pi/weather/predict
-mv /home/pi/raspberry-noaa/schedule.sh /home/pi/weather/predict
-mv /home/pi/raspberry-noaa/schedule_sat.sh /home/pi/weather/predict
-mv /home/pi/raspberry-noaa/sun.py /home/pi/weather/predict
+mv /home/pi/raspberry-noaa/weathertweeter.py /home/pi/weather/predict
+mv /home/pi/raspberry-noaa/receive_and_process_satellite.sh /home/pi/weather/predict
+mv /home/pi/raspberry-noaa/schedule_all.sh /home/pi/weather/predict
+mv /home/pi/raspberry-noaa/schedule_satellite.sh /home/pi/weather/predict
 ```
 
 ```
 cd weather/predict/
-chmod +x post.py
-chmod +x prune.sh
+chmod +x weathertweeter.py
 chmod +x schedule_satellite.sh
 chmod +x schedule_all.sh
 chmod +x schedule_satellite.sh
-chmod +x sun.py
 ```
 
 Set your Twitter credentials
 Go to Twitter Developer site and apply for a developer account.
-Set your credentials on post.py
-
+Set your credentials on weathertweeter.py
 ```
 CONSUMER_KEY = ''
 CONSUMER_SECRET = ''
@@ -178,36 +173,28 @@ ACCESS_TOKEN_SECRET = ''
 ```
 
 Set Nginx vhost
-Copy the nginx.cfg file to `/etc/nginx/conf.d/` folder. Configure your paths then reload nginx
+Copy the nginx.cfg file to `/etc/nginx/conf.d/` folder. 
 
 ```
-cd /home/pi/raspberry-noaa
+cd /home/pi/NOAA
 sudo mv nginx.cfg /etc/nginx/conf.d/
-sudo mv /home/pi/raspberry-noaa/index.html /var/www/
+sudo mv /home/pi/NOAA/index.html /var/www/
 sudo systemctl reload nginx
-```
-
-fstab
-
-First mount ramfs to a folder:
-```
-sudo mkdir /var/ramfs
-sudo mount -t ramfs -o size=100M ramfs /var/ramfs/
 ```
 
 Cron the scheduling job
 ```
-crontab -e
+crontab -e 1 0 * * * /home/pi/weather/predict/schedule_all.sh
 ```
 
 ```
-cat <(crontab -l) <(echo "1 0 * * * /home/pi/raspberry-noaa/schedule.sh") | crontab -
+scheadule
 ```
 
 run it!!!
 
 ```
-sudo /home/pi/weather/predict/schedule.sh
+/home/pi/weather/predict/schedule_all.sh
 ```
 
 ------------------------------------------------------------------------------------------------------------------------
