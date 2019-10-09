@@ -135,16 +135,82 @@ mkdir predict
 cd predict
 ```
 
-### install Twython
+--------------------------------------------------------------------------------------------------------------
+
+### Install Twython
 Twitter upload
 
+Install python 3
+
 ```
-sudo pip install -U pip 
+sudo apt-get install python3
+sudo apt-get install python3-pip
 ```
+
 (this will uninstall pip and replace it with a version that works).
 
 ```
 sudo pip install twython
+```
+--------------------------------------------------------------------------------------------------------------
+### Discord bot
+Discord upload
+
+install python3 and pip if not done in twython
+
+```
+sudo apt-get install python3
+sudo apt-get install python3-pip
+```
+
+```
+sudo python3 -m pip install -U discord.py[voice]
+```
+
+```
+mkdir ~/pipy_bot
+cd ~/pipy_bot
+touch bot.py
+vi bot.py
+```
+
+```
+import discord
+from discord.ext import commands
+
+TOKEN = ''
+
+description = '''ninjaBot in Python'''
+bot = commands.Bot(command_prefix='?', description=description)
+
+@bot.event
+async def on_ready():
+    print('Logged in as')
+    print(bot.user.name)
+    print(bot.user.id)
+    print('------')
+
+
+@bot.command()
+async def hello(ctx):
+    """Says world"""
+    await ctx.send("world")
+
+
+@bot.command()
+async def add(ctx, left : int, right : int):
+    """Adds two numbers together."""
+    await ctx.send(left + right)
+
+bot.run(TOKEN)
+
+```
+
+
+Run the bot [need to add to cron later and a cleanup
+
+```
+python3 bot.py
 ```
 
 --------------------------------------------------------------------------------------------------------------
