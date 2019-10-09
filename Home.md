@@ -79,6 +79,10 @@ sudo dpkg -i wxtoimg-armhf-2.11.2-beta.deb
 > REBOOT DEVICE! (changes need to take effect)
 
 ```
+sudo shutdown -r now
+```
+
+```
 rtl_test
 ```
 
