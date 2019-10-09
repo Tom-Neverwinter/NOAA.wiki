@@ -92,6 +92,14 @@ rtl_test
 
 confirm radio is working.
 
+```
+rtl_eeprom -s 00000101 
+```
+
+NOTE:
+Please do NOT use 00000000, 00000001, 00000002, 0, 1, 2 etc, as these numbers will cause conflict with device index which are 0, 1, 2, etc.
+
+Use 00000101, 00000102, 00000103 etc.
 ------------------------------------------------------------------------------------------------------------------------
 
 set ground position in predict; https://gps-coordinates.org/ (need North and west, enter the non decimal version as it is too stupid to accept negatives)
