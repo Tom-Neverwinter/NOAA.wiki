@@ -153,6 +153,16 @@ sudo apt-get install python3-pip
 ```
 sudo pip install twython
 ```
+
+--------------------------------------------------------------------------------------------------------------
+
+### Imgur bot
+https://github.com/Imgur/imgurpython
+
+```
+pip install imgurpython
+```
+
 --------------------------------------------------------------------------------------------------------------
 ### Discord bot
 Discord upload [based on this: https://www.gngrninja.com/code/2017/3/24/python-create-discord-bot-on-raspberry-pi ]
