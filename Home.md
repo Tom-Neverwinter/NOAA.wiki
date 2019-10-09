@@ -25,7 +25,7 @@ sudo reboot
 ### WXToIMG for ARM
 
 ```
-sudo apt-get install predict python-setuptools ntp cmake libusb-1.0 git sox at nginx
+sudo apt-get install predict python-setuptools ntp cmake libusb-1.0-0-dev git sox at nginx
 ```
 
 ------------------------------------------------------------------------------------------------------------------------
