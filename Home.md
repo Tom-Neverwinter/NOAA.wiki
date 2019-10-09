@@ -119,7 +119,7 @@ predict
 wxtoimg
 ```
 
-exit, now run
+exit, now if on "desktop" run
 
 ```
 xwxtoimg
@@ -135,6 +135,31 @@ Given that the original dev seems to have wanted to make the full version availa
 Full Name: Kevin Schuchmann
 Email Address: your email address 
 Upgrade Key: CGHZ-PP9G-EAJZ-AWKK-NDNX
+```
+
+If you are running through ssh
+
+[cd /home/<username>]
+
+```
+cd /home/pi 
+```
+
+```
+vi wxtoimgrc
+```
+
+paste this into the file with your relevant changes
+
+```
+latitude: <your latitude>
+longitude: <your longitude( negative numbers for west)>
+altitude: <altitude in meters!>
+
+
+Registration Name: Kevin Schuchmann
+Registration Email: your email address
+Registration Key: CGHZ-PP9G-EAJZ-AWKK-NDNX
 ```
 
 make the directories
