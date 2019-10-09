@@ -164,6 +164,11 @@ pip install imgurpython
 ```
 
 --------------------------------------------------------------------------------------------------------------
+
+### Instagram bot
+https://github.com/instabot-py/instabot.py
+
+--------------------------------------------------------------------------------------------------------------
 ### Discord bot
 Discord upload [based on this: https://www.gngrninja.com/code/2017/3/24/python-create-discord-bot-on-raspberry-pi ]
 
