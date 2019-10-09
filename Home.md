@@ -202,8 +202,13 @@ run it!!!
 ```
 
 ------------------------------------------------------------------------------------------------------------------------
-I still have not gotten this part to work properly. junk pile and stuff to work on.
+I still have not gotten this part to work properly.
 ------------------------------------------------------------------------------------------------------------------------
+Original article on this build:
+https://www.instructables.com/id/Raspberry-Pi-NOAA-Weather-Satellite-Receiver/
+
+plagerized from the instructable:
+https://www.element14.com/community/docs/DOC-91312/l/episode-370-raspberry-pi-noaa-satellite-receiver
 
 http://voiceoverman.wixsite.com/noaam2/setting-up-ubuntu-
 
@@ -212,3 +217,6 @@ https://github.com/evansgp/raspbian-sdr
 https://drive.google.com/drive/folders/1WViWl7iWC1_keWlAQevRP7une2DGdugp
 
 https://do7psl.de/weather-fax-wxtoimg-raspberry-pi-wetterdaten-weewx/
+
+adds twitter functionality:
+https://github.com/reynico/raspberry-noaa/wiki/Initial-installation-and-configuration
