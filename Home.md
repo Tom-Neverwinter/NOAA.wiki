@@ -162,6 +162,8 @@ Registration Email: your email address
 Registration Key: CGHZ-PP9G-EAJZ-AWKK-NDNX
 ```
 
+shift zz to save and exit (make sure it copied correctly)
+
 make the directories
 
 ```
