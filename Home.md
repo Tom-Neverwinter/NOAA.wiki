@@ -160,7 +160,7 @@ sudo pip install twython
 https://github.com/Imgur/imgurpython
 
 ```
-pip install imgurpython
+sudo pip install imgurpython
 ```
 
 --------------------------------------------------------------------------------------------------------------
