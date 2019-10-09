@@ -154,7 +154,7 @@ sudo pip install twython
 ```
 --------------------------------------------------------------------------------------------------------------
 ### Discord bot
-Discord upload
+Discord upload [based on this: https://www.gngrninja.com/code/2017/3/24/python-create-discord-bot-on-raspberry-pi ]
 
 install python3 and pip if not done in twython
 
