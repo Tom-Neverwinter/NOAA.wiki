@@ -2,7 +2,7 @@
 ------------------------------------------------------------------------------------------------------------------------
 
 ## Raspberry PI operating system
-I'm using Raspbian (stretch NOT compatible) as it have full support for Raspberry PI, simple package manager and it's pretty stable I'm using this; http://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/ (needs alsamixer)
+I'm using Raspbian (stretch NOT compatible) as it have full support for Raspberry PI, simple package manager and it's pretty stable I'm using this; https://downloads.raspberrypi.org/raspbian/images/raspbian-2019-04-09/ (needs alsamixer)
 
 ```
 sudo passwd root
