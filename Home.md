@@ -31,6 +31,7 @@ check alsa:
 ```
 aplay --version
 ```
+to fix alsa: https://scribles.net/updating-alsa-on-raspbian-stretch/
 ------------------------------------------------------------------------------------------------------------------------
 
 ## Install rtl_sdr
