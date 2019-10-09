@@ -26,6 +26,11 @@ sudo reboot
 sudo apt-get install predict python-setuptools ntp cmake libusb-1.0-0-dev git sox at nginx build-essential
 ```
 
+check alsa:
+
+```
+aplay --version
+```
 ------------------------------------------------------------------------------------------------------------------------
 
 ## Install rtl_sdr
