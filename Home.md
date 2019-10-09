@@ -92,6 +92,9 @@ rtl_test
 
 confirm radio is working.
 
+
+FOR MULTI RTL-SDR setups changing the serial may be beneficial. [ http://www.airnavsystems.com/forum/index.php?topic=19831.msg268761#msg268761 ]
+
 ```
 rtl_eeprom -s 00000101 
 ```
