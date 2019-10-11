@@ -350,3 +350,5 @@ https://do7psl.de/weather-fax-wxtoimg-raspberry-pi-wetterdaten-weewx/
 
 adds twitter functionality:
 https://github.com/reynico/raspberry-noaa/wiki/Initial-installation-and-configuration
+
+https://voiceoverman.wixsite.com/noaam2/setting-up-ubuntu-
