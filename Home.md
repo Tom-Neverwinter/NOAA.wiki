@@ -354,3 +354,6 @@ https://github.com/reynico/raspberry-noaa/wiki/Initial-installation-and-configur
 https://voiceoverman.wixsite.com/noaam2/setting-up-ubuntu-
 
 http://wx.philandmel.com/receiver-control/
+
+star-track kepler updating 
+https://www.space-track.org/documentation#howto
